@@ -1,6 +1,6 @@
 [package]
 name        = "zigzag-nv"
-version     = "0.1.5"
+version     = "0.1.6"
 description = "ZigZag folding of signed integers onto unsigned ones, at 32 and 64 bits, so a varint encoder spends bytes on a number's magnitude rather than on its sign.  The transform Protocol Buffers applies before writing an sint32 or sint64."
 license     = "Apache-2.0"
 
@@ -18,6 +18,7 @@ tags        = ["zigzag", "varint", "protobuf"]
 repository  = "https://github.com/novolang/zigzag-nv"
 maintainers = ["novo-lang"]
 main        = "src/main.nv"
+novo        = ">= 0.23.0"
 
 # The README is the package's one page.  Its own first heading is the
 # package name, which says nothing in a list of this package's pages, so
